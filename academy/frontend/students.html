@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Students</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<script src="js/nav.js"></script>
+<main>
+<h2>Students</h2>
+<div class="box">
+  <b>Add student:</b>
+  <input id="newName" placeholder="Student name (required)">
+  <select id="newClass"></select>
+  <button onclick="addStudent()">Add Student</button><br>
+  <b>Add column:</b>
+  <input id="newColumn" placeholder="e.g. Blood group, Warning">
+  <label><input type="checkbox" id="newVisible"> show to students</label>
+  <button onclick="addColumn()">Add Column</button><br>
+  <b>Search:</b> <input id="search" placeholder="Type a name" oninput="draw()">
+  <a href="/api/students/export">Download all as CSV (Excel)</a>
+</div>
+<p>Give a student a login with the Username/Password boxes in their row and press <b>Set login</b>.
+Leave the password empty to keep the old one.</p>
+<div class="scroll"><table id="table"></table></div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/students.js"></script>
+</body>
+</html>
